@@ -1,0 +1,2 @@
+import React from "react";
+export default function PageHero({eyebrow,title,description}){return <section className="page-hero"><div className="page-width"><span className="eyebrow">{eyebrow}</span><h1>{title}</h1><p>{description}</p></div></section>}
